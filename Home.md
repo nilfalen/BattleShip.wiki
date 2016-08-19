@@ -1,1 +1,4 @@
-Welcome to the BattleShip wiki!
+# BattleShips!
+Breif
+## Members:
+Cody Philip
