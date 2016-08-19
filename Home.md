@@ -1,8 +1,8 @@
 # BattleShips!
 Breif
 ## Members:
-Cody Philip
+Leader: Cody Philip
 
-Ce Zheng
+Developer: Ce Zheng
 
-Sang Nguyen
+Developer: Sang Nguyen
