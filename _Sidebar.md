@@ -4,11 +4,11 @@
 
 **Getting Started on BattleShip**
 
-* [Gameplay Overview](https://github.com/nilfalen/BattleShip/wiki/2.-Gameplay-Overview)
-* [Game Screens](https://github.com/nilfalen/BattleShip/wiki/3.-Game-Screens-and-Flow)
-* [User Interface](https://github.com/nilfalen/BattleShip/wiki/4.-User-Interface)
-* [Gameplay](https://github.com/nilfalen/BattleShip/wiki/5.-Gameplay)
-* [Assets](https://github.com/nilfalen/BattleShip/wiki/6.-Assets)
+* [Gameplay Overview](https://github.com/nilfalen/BattleShip/wiki/Gameplay-Overview)
+* [Game Screens](https://github.com/nilfalen/BattleShip/wiki/Game-Screens-and-Flow)
+* [User Interface](https://github.com/nilfalen/BattleShip/wiki/User-Interface)
+* [Gameplay](https://github.com/nilfalen/BattleShip/wiki/Gameplay)
+* [Assets](https://github.com/nilfalen/BattleShip/wiki/Assets)
 
 **Documentation**
 
