@@ -17,3 +17,7 @@
 * **MenuController.vb** (handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu.)
 
 * **UtilityFunctions.vb** (This includes a number of utility methods for drawing and interacting with the Mouse.)
+
+* **AIHardPlayer.vb** (Declare the hard-level AI actions and controls.)
+
+* **AIMediumPlayer.vb** (Declare the medium-level AI actions and controls.)
