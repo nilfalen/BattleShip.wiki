@@ -13,5 +13,5 @@
 **Documentation**
 
 * [Known Bugs](https://github.com/nilfalen/BattleShip/wiki/Bugs)
-* [Files](https://github.com/nilfalen/BattleShip/wiki/Files)
+* [Files](https://github.com/nilfalen/BattleShip/wiki/List-of-Files)
 * [Extensions](https://github.com/nilfalen/BattleShip/wiki/Extensions)
