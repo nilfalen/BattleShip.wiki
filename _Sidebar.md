@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/nilfalen/BattleShip/wiki/1.-Home)
+* [Home](https://github.com/nilfalen/BattleShip/wiki)
 
 **Getting Started on BattleShip**
 
