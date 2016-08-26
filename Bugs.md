@@ -1,12 +1,13 @@
 == Known Bugs ===============================================
 
 [Template]
+
 == 26/08 ====================================================
 
 * Bug 1:
 
-** Description
+Description
 
 * Bug 2:
 
-** Description
+Description
