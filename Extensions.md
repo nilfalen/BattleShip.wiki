@@ -1,3 +1,4 @@
 # Extensions
 
-* [Start of possible extentions]
+* Lan Multiplayer
+*
