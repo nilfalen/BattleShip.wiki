@@ -21,3 +21,13 @@
 * **AIHardPlayer.vb** (Declare the hard-level AI actions and controls.)
 
 * **AIMediumPlayer.vb** (Declare the medium-level AI actions and controls.)
+
+* **AIOption.vb** (Enumeration of AI levels)
+
+* **AIPlayer.vb** (Declare AI player's functionality to generate coordinates and shoot at tiles.)
+
+* **AttackResult.vb** (Handle Attack results)
+
+* **BattleShipGame.vb** (The BattleShipsGame controls a big part of the game. It will add the two players to the game and make sure that both players ships are all deployed before starting the game. It also allows players to shoot and swap turns between player. It will also check if players are destroyed.)
+
+* **Direction.vb** (Declare the direction the ship can be oriented.)
