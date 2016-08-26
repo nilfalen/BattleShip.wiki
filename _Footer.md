@@ -1,0 +1,1 @@
+Do not remove bugs from this list, just add a new section with the date and the known bugs in the code at the top of the page
