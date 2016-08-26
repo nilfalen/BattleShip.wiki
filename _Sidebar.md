@@ -9,3 +9,7 @@
 * [User Interface](https://github.com/nilfalen/BattleShip/wiki/4.-User-Interface)
 * [Gameplay](https://github.com/nilfalen/BattleShip/wiki/5.-Gameplay)
 * [Assets](https://github.com/nilfalen/BattleShip/wiki/6.-Assets)
+
+**Documentation**
+
+* [Known Bugs](https://github.com/nilfalen/BattleShip/wiki/Bugs)
