@@ -2,6 +2,30 @@
 
 _Update date: 02/09/2016_
 
+* Difficulty
+
+Found Date: 02/09/2016
+
+Description: The difficulty feels the same, no watter what difficulty is selected.
+
+* Ship placement
+
+Date Found: 02/09/2016
+
+Description: When placing ships, the placement is off, it seems to place them 4 tiles below the selected tile.
+
+* Rotate
+
+Date Found: 02/09/2016
+
+Decription: Rotation buttons do not work. You can select one, but not the other. After selection you cannot select either. Only the horizontal button works.
+
+* Buttons
+
+Date Found: 02/09/2016
+
+Description: After selecting the rotate button
+
 * Commented code
 
 Found date: 02/09/2016
