@@ -16,8 +16,6 @@
 * [Files](https://github.com/nilfalen/BattleShip/wiki/List-of-Files)
 * [Extensions](https://github.com/nilfalen/BattleShip/wiki/Extensions)
 
-**Coding Standart**
 
-
-
-**Converting Tools**
+* [Coding Standard](https://github.com/nilfalen/BattleShip/wiki/Coding-Standard)
+* [Converting Tools](https://github.com/nilfalen/BattleShip/wiki/Converting-Tools)
