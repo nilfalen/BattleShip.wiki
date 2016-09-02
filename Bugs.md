@@ -24,7 +24,7 @@ Decription: Rotation buttons do not work. You can select one, but not the other.
 
 Date Found: 02/09/2016
 
-Description: After selecting the rotate button
+Description: After selecting the rotate button the play button cannot be selected. It will just place a battlehip below the play button. The way to stop the bug is to select a battleship on the left hand side. After this, the play button can be pressed again. 
 
 * Commented code
 
