@@ -20,9 +20,7 @@ From a brief glance, these are similar to the Microsoft Standards above
 
 Lance Hunt C# Coding Standards for .NET
 
-http://se.inf.ethz.ch/old/teaching/ss2007/251-0290-
-
-00/project/CSharpCodingStandards.pdf
+http://se.inf.ethz.ch/old/teaching/ss2007/251-0290-00/project/CSharpCodingStandards.pdf
 
 A nice pdf with tables and plenty of good examples of code
 
