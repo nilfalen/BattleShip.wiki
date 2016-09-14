@@ -1,33 +1,35 @@
-Clicking Scores shows High Scores 
+No - Clicking Scores shows High Scores 
 
-Clicking Quit Quits
+Yes - Clicking Quit Quits
 
-Setup shows : easy, medium & hard
+Yes - Setup shows : easy, medium & hard
 
-Clicking these does nothing
+Yes - Clicking these does nothing
 
-Pressing Esc shows : return, surrender, quit
+Yes - Pressing Esc shows : return, surrender, quit
 
-Clicking the circular arrow (or pressing r) randomises the ship locations
+Yes - Clicking the circular arrow (or pressing r) randomises the ship locations
 
-All ships are placed 4 lower than expected
+Yes - All ships are placed 4 lower than expected
 
-Rotation Arrows are quite broken :/
+Yes - Rotation Arrows are quite broken :/
 
-Play does not appear unless all ships are placed
+Yes - Play does not appear unless all ships are placed
 
-Clicking selects a target
+Yes - Clicking selects a target
 
-The AI automatically retaliates
+Yes - The AI automatically retaliates
 
-miss = blue
+Yes - miss = blue
 
-hit = red
+Yes - hit = red
 
-if you hit something you fire again
+Yes - if you hit something you fire again
 
-FPS in bottom right
+Yes - FPS in bottom right
 
-Clicking play sometimes removes a ship
+??? - Clicking play sometimes removes a ship
 
-If the ai hits you it shows in small map by red surround on gray ships
+Yes - If the ai hits you it shows in small map by red surround on gray ships
+
+No - Winning does not exit the game
