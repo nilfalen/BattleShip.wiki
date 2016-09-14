@@ -1,4 +1,4 @@
-All of the above should say Yes
+All of the items listed below should say Yes
 
 No - Clicking Scores shows High Scores 
 
