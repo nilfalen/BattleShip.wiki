@@ -1,3 +1,5 @@
+All of the above should say Yes
+
 No - Clicking Scores shows High Scores 
 
 Yes - Clicking Quit Quits
@@ -28,7 +30,7 @@ Yes - if you hit something you fire again
 
 Yes - FPS in bottom right
 
-??? - Clicking play sometimes removes a ship
+Yes - Clicking play sometimes removes a ship
 
 Yes - If the ai hits you it shows in small map by red surround on gray ships
 
