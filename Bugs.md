@@ -1,32 +1,32 @@
 # Known Bugs
 
-_Update date: 02/09/2016_
+_Update date: 27/09/2016_
 
-* Difficulty
+* Difficulty 
 
 Found Date: 02/09/2016
 
-Description: The difficulty feels the same, no watter what difficulty is selected.
+Description: The difficulty feels the same, no matter what difficulty is selected.
 
-* Ship placement
+* Ship placement - FIXED
 
 Date Found: 02/09/2016
 
 Description: When placing ships, the placement is off, it seems to place them 4 tiles below the selected tile.
 
-* Rotate
+* Rotate - FIXED
 
 Date Found: 02/09/2016
 
 Decription: Rotation buttons do not work. You can select one, but not the other. After selection you cannot select either. Only the horizontal button works.
 
-* Buttons
+* Buttons - FIXED
 
 Date Found: 02/09/2016
 
 Description: After selecting the rotate button the play button cannot be selected. It will just place a battlehip below the play button. The way to stop the bug is to select a battleship on the left hand side. After this, the play button can be pressed again. 
 
-* Commented code
+* Commented code - FIXED
 
 Found date: 02/09/2016
 
