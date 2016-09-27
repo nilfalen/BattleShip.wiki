@@ -38,9 +38,3 @@ Found date: 01/09/2016
 
 Description: There is a AI player type declared in AIOption.vb file called "Easy" whereas there is no such file or code to define. 
 
-* Lack of code
-
-Found date: 30/09/2016
-
-Description: It is mentioned in file "ShipName.vb" that ships have different names and types. However there is only one name occur in property "Name" in "Ship.vb" file.
-
