@@ -2,6 +2,12 @@
 
 _Update date: 27/09/2016_
 
+* Lack of file
+
+Found date: 01/09/2016
+
+Description: There is a AI player type declared in AIOption.vb file called "Easy" whereas there is no such file or code to define. 
+
 * Difficulty 
 
 Found Date: 02/09/2016
@@ -31,10 +37,4 @@ Description: After selecting the rotate button the play button cannot be selecte
 Found date: 02/09/2016
 
 Description: some code in GameController.vb file that related to human player control had been commented which should not. (in line 84, 96)
-
-* Lack of file
-
-Found date: 01/09/2016
-
-Description: There is a AI player type declared in AIOption.vb file called "Easy" whereas there is no such file or code to define. 
 
