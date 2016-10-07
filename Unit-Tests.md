@@ -5,4 +5,4 @@ Unit Tests
 
 - Assure the correct size is initiate when a ship is created.
 
-- Assure the correct tiles are allocated when a ship is deployed.
+- Assure the battleship is destroyed when it is supposed to be.
