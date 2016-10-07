@@ -20,7 +20,7 @@ Date Found: 02/09/2016
 
 Description: When placing ships, the placement is off, it seems to place them 4 tiles below the selected tile.
 
-* Rotate - FIXED - Brendan
+* Rotate - FIXED
 
 Date Found: 02/09/2016
 
