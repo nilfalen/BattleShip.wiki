@@ -19,3 +19,4 @@
 * [Converting Tools](https://github.com/nilfalen/BattleShip/wiki/Converting-Tools)
 * [Things VB can do](https://github.com/nilfalen/BattleShip/wiki/Things-VB-can-do)
 * [Things C# can do](https://github.com/nilfalen/BattleShip/wiki/Things-C%23(Xamarin)-can-do)
+* [Unit Tests](https://github.com/nilfalen/BattleShip/wiki/Unit-Tests)
