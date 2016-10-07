@@ -11,3 +11,6 @@ Unit Tests
 
 - Game Controller Unit Test
      - Start Game Test
+
+- Game Status Unit Test
+     - Game Status Test
