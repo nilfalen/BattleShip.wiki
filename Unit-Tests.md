@@ -8,3 +8,6 @@ Unit Tests
      - Ship Size Test
 
      - Ship Destroy Test
+
+- Game Controller Unit Test
+     - New Palyer Test
