@@ -10,4 +10,4 @@ Unit Tests
      - Ship Destroy Test
 
 - Game Controller Unit Test
-     - New Palyer Test
+     - Start Game Test
