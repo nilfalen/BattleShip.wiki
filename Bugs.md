@@ -2,13 +2,13 @@
 
 _Update date: 27/09/2016_
 
-* Lack of file
+* Lack of file - FIXED
 
 Found date: 01/09/2016
 
 Description: There is a AI player type declared in AIOption.vb file called "Easy" whereas there is no such file or code to define. 
 
-* Difficulty 
+* Difficulty - FIXED
 
 Found Date: 02/09/2016
 
