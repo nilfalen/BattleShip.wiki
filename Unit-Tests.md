@@ -1,8 +1,10 @@
 Unit Tests
 ----------
 
-- Assure the correct names are fetched when Ship.Name is called.
+- Ship Unit Test
+     
+     - Ship Name Test
 
-- Assure the correct size is initiate when a ship is created.
+     - Ship Size Test
 
-- Assure the battleship is destroyed when it is supposed to be.
+     - Ship Destroy Test
