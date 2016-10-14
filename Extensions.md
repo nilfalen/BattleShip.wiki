@@ -6,5 +6,5 @@
     - We aim to implement dialog exchanges with the AI, these exchanges will be triggered by what’s going on in the game.
 * Increase High Score Name Space
     - Increase The Space Allocated to Type Your Name in the high score.
-* Fix Shot Counter
-    -When you shoot the same space twice, the score increases, needs to be fixed.
+* Improve Shot Counter
+    - When you shoot the same space twice, the score increases, needs to be fixed.
